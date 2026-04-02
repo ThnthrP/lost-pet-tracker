@@ -30,6 +30,8 @@ This system improves accessibility and coordination by allowing users to share i
 ### 🐱 Add Lost Cat Form
 ![Add Cat](screenshots/add-cat-form.png)
 
+---
+
 ### 🔎 Search & Listing Page
 ![Search](screenshots/search-listing.png)
 
@@ -39,14 +41,29 @@ This system improves accessibility and coordination by allowing users to share i
 ### 📊 Filtered Results Page
 ![Filtered Results](screenshots/filtered-results.png)
 
+---
+
 ### 🐱 All Cats Listing Page
 ![All Cats](screenshots/all-cats-listing.png)
 
 ### 📄 Cat Details Modal
 ![Details](screenshots/cat-details-modal.png)
 
+---
+
 ### 🛠 Admin Dashboard
 ![Admin](screenshots/admin-dashboard.png)
+
+---
+
+### 📊 Reports Dashboard
+![Report](screenshots/report-dashboard.png)
+
+### 📊 Reports Summary Table
+![Report Table](screenshots/report-summary-table.png)
+
+### 📊 Reports Statistics (By Month / Year)
+![Report Stats](screenshots/report-stats.png)
 
 ---
 
