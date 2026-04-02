@@ -108,10 +108,10 @@ institute
 ---
 
 ## 🚀 Future Improvements
-📱 Responsive design (mobile-friendly)
-🔔 Notification system (Email / LINE)
-📍 Google Maps integration
-🤖 AI-based image matching for pets
+- 📱 Responsive design (mobile-friendly)
+- 🔔 Notification system (Email / LINE)
+- 📍 Google Maps integration
+- 🤖 AI-based image matching for pets
 
 ---
 
