@@ -90,14 +90,22 @@ This system improves accessibility and coordination by allowing users to share i
 ## 🗂️ Project Structure
 
 ```plaintext
+lost-pet-tracker/
+│
 ├── config/                 # Database configuration
 ├── images/                 # Static images
 ├── upload/                 # Uploaded images
+├── screenshots/            # README images
+│
 ├── admin.php               # Admin panel
+├── admin_info.php          # Admin information
 ├── cat.php                 # Cat management
 ├── cat_all.php             # List all cats
+│
 ├── LostDogsAndCatsDB.sql   # Database schema
-└── *.css                   # Stylesheets
+├── *.css                   # Stylesheets
+│
+└── README.md
 ```
 
 ---
