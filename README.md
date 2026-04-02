@@ -33,6 +33,18 @@ This system improves accessibility and coordination by allowing users to share i
 ### 🔎 Search & Listing Page
 ![Search](screenshots/search-listing.png)
 
+### 🎛 Filter Page
+![Filter](screenshots/filter-page.png)
+
+### 📊 Filtered Results Page
+![Filtered Results](screenshots/filtered-results.png)
+
+### 🐱 All Cats Listing Page
+![All Cats](screenshots/all-cats-listing.png)
+
+### 📄 Cat Details Modal
+![Details](screenshots/cat-details-modal.png)
+
 ### 🛠 Admin Dashboard
 ![Admin](screenshots/admin-dashboard.png)
 
