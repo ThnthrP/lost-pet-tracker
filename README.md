@@ -116,8 +116,8 @@ institute
 ---
 
 ## 👨‍🎓 Authors
-Adeelah Tanyongma
-Tanatorn Pethmunee
+- Adeelah Tanyongma
+- Tanatorn Pethmunee
 
 ---
 
