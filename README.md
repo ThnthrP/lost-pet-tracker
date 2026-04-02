@@ -28,7 +28,8 @@ This system improves accessibility and coordination by allowing users to share i
 ![Login](screenshots/login-page.png)
 
 ### 🐱 Add Lost Cat Form
-![Add Cat](screenshots/add-cat-form.png)
+![Add Cat 1](screenshots/add-cat-form-1.png)
+![Add Cat 2](screenshots/add-cat-form-2.png)
 
 ---
 
@@ -63,7 +64,8 @@ This system improves accessibility and coordination by allowing users to share i
 ![Report Table](screenshots/report-summary-table.png)
 
 ### 📊 Reports Statistics (By Month / Year)
-![Report Stats](screenshots/report-stats.png)
+![Report Stats 1](screenshots/report-stats-1.png)
+![Report Stats 2](screenshots/report-stats-2.png)
 
 ---
 
