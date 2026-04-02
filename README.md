@@ -1,32 +1,64 @@
-🐱 Lost Cats Database System (Web Application)
-📌 Overview
+# 🐱 Lost Cats Database System (Web Application)
+
+## 📌 Overview
 
 The Lost Cats Database System is a web-based application designed to help users report, search, and track lost cats efficiently.
 
 This system improves accessibility and coordination by allowing users to share information about lost pets in a centralized database.
 
-🎯 Features
-🔐 User authentication (Register / Login)
-🐱 Add, edit, and delete lost cat information
-🔎 Search and filter lost cats
-📊 Admin dashboard with reporting system
-👨‍💼 User management
-📍 Location-based data (province, district, subdistrict)
+---
 
-🖼️ Screenshots
-🏠 Homepage
-🔐 Login / Register Page
-🐱 Add Lost Cat Form
-🔎 Search & Listing Page
-🛠 Admin Dashboard
+## 🎯 Features
 
-🏗️ Tech Stack
-Frontend: HTML, CSS, JavaScript
-Backend: PHP
-Database: MySQL / MariaDB
-Server: Apache (XAMPP)
+- 🔐 User authentication (Register / Login)
+- 🐱 Add, edit, and delete lost cat information
+- 🔎 Search and filter lost cats
+- 📊 Admin dashboard with reporting system
+- 👨‍💼 User management
+- 📍 Location-based data (province, district, subdistrict)
 
-🗂️ Project Structure
+---
+
+## 🖼️ Screenshots
+
+### 🏠 Homepage
+![Homepage](screenshots/homepage.png)
+
+### 🔐 Login / Register Page
+![Login](screenshots/login-page.png)
+
+### 🐱 Add Lost Cat Form
+![Add Cat](screenshots/add-cat-form.png)
+
+### 🔎 Search & Listing Page
+![Search](screenshots/search-listing.png)
+
+### 🛠 Admin Dashboard
+![Admin](screenshots/admin-dashboard.png)
+
+---
+
+## 🏗️ Tech Stack
+
+### Frontend
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+- PHP
+
+### Database
+- MySQL / MariaDB
+
+### Server
+- Apache (XAMPP)
+
+---
+
+## 🗂️ Project Structure
+
+```plaintext
 ├── config/                 # Database configuration
 ├── images/                 # Static images
 ├── upload/                 # Uploaded images
@@ -35,8 +67,11 @@ Server: Apache (XAMPP)
 ├── cat_all.php             # List all cats
 ├── LostDogsAndCatsDB.sql   # Database schema
 └── *.css                   # Stylesheets
+```
 
-⚙️ Installation
+---
+
+## ⚙️ Installation
 1. Clone the repository
 git clone https://github.com/your-repo.git
 2. Move project to XAMPP directory
@@ -47,31 +82,45 @@ Import file:
 LostDogsAndCatsDB.sql
 4. Run the project
 http://localhost/your-project
-👥 User Roles
-👤 User
+
+---
+
+## 👥 User Roles
+
+### 👤 User
 Register / Login
 Add lost cat information
 Edit / delete their data
 Track status of their reports
-🛠 Admin
+
+### 🛠 Admin
 Manage all cat records
 Update status (Lost / Found)
 View reports
 Manage users
-📊 Database (Main Tables)
+### 📊 Database (Main Tables)
 user_group1
 cat
 breed
 province, district, subdistrict
 institute
-🚀 Future Improvements
+
+---
+
+## 🚀 Future Improvements
 📱 Responsive design (mobile-friendly)
 🔔 Notification system (Email / LINE)
 📍 Google Maps integration
 🤖 AI-based image matching for pets
-👨‍🎓 Authors
+
+---
+
+## 👨‍🎓 Authors
 Adeelah Tanyongma
 Tanatorn Pethmunee
-📄 License
+
+---
+
+## 📄 License
 
 This project is for educational purposes.
