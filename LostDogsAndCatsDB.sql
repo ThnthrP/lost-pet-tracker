@@ -99,16 +99,13 @@ drop table if exists user_group1;
 
 -- admin
 -- INSERT INTO user_group1(fname, lname, user_address, user_tel, user_email, password) 
---                 VALUES('ธนธร', 'เพชรมุณี', '88 ถ.ดวงจันทร์', '0982011111', 
---                        '6210210636@psu.ac.th', '12345');
+--                 VALUES('Admin', 'Example', '1 Example Road', '0000000000', 
+--                        'admin@example.com', 'change_me');
 
 -- user
 -- INSERT INTO user_group1(fname, lname, user_address, user_tel, user_email, password) 
---                 VALUES('ปวันรัตน์', 'มวย', '17/4 หมู่ 5 ถ.บำรุงราษฎร์ ต.พิบูลสงคราม อ.เมือง จ.เชียงราย 51000', '0948985733', 
---                        'pawannarat_m@gmail.com', '12345');
--- INSERT INTO user_group1(fname, lname, user_address, user_tel, user_email, password) 
---                 VALUES('อุษา', 'มณี', '89 ถ.ดวงจันทร์', '0952011111', 
---                        'usa_m@gmail.com', '12345');
+--                 VALUES('User', 'Example', '2 Example Road', '0000000000', 
+--                        'user@example.com', 'change_me');
 
 
 
